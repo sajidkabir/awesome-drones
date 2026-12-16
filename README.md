@@ -97,8 +97,10 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 * [DJI Onboard SDK](https://github.com/dji-sdk/Onboard-SDK) - The Onboard SDK allows you to connect to a supported DJI flight controller using a serial port (TTL UART).
 * [GoBot](https://github.com/hybridgroup/gobot) - Golang framework for robotics, drones, and the Internet of Things (IoT).
 * [Libcyphal](https://github.com/OpenCyphal-Garage/libcyphal) - Portable reference implementation of the Cyphal protocol stack in C++ for embedded systems and Linux. Formerly known as LibUAVCAN.
+* [lidar-mission-planner](https://github.com/sajidkabir/lidar-mission-planner) - Drone LiDAR survey mission planner: flight lines, overlap, point density, USGS quality checks and mission pricing. Python, MIT.
 * [MAVLink](https://github.com/mavlink/mavlink) - Micro Air Vehicle Message Marshalling Library.
 * [MAVROS](https://github.com/mavlink/mavros) - MAVLink to ROS gateway with a proxy for Ground Control Station.
+* [uav-link-budget](https://github.com/sajidkabir/uav-link-budget) - UAV radio link budget calculator: range, fade margin, Fresnel clearance and band analysis for drone control and video links. Python, MIT.
 
 ### Ground Control Stations
 
